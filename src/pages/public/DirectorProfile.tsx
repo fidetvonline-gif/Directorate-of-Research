@@ -32,7 +32,7 @@ export default function DirectorProfile() {
                 <div className="w-44 h-56 md:w-52 md:h-64 rounded-xl bg-stone-800 border border-white/15 mx-auto mb-8 flex items-center justify-center overflow-hidden">
                   {!imgError ? (
                     <img
-                      src="https://fedpolyukana.edu.ng/wp-content/uploads/2024/08/DR-ALOYSIUS.jpg"
+                      src="https://user58572.na.imgto.link/public/20261120/3e2dcf1d45a2cb019e402f13-whatsapp-image-2026-11-20-at-3-57-40-pm.avif"
                       alt="Dr. Daniel Aniekan Aloysius"
                       className="w-full h-full object-cover object-top"
                       referrerPolicy="no-referrer"

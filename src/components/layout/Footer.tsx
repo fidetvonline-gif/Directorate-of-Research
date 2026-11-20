@@ -94,7 +94,14 @@ export default function Footer() {
           <div className="flex flex-wrap justify-center gap-8">
             <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
-            <span className="text-brand-secondary">Powered by Fidetvmedia Studio</span>
+            <a
+              href="https://fidelissibe.fidetv.online/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand-secondary hover:text-white transition-colors"
+            >
+              Powered by Fidetvmedia Studio
+            </a>
           </div>
         </div>
       </div>
