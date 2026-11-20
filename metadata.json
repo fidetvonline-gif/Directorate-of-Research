@@ -1,0 +1,8 @@
+{
+  "name": "Remix Directorate of Research, Federal Polytechnic Ukana",
+  "description": "o provide a centralized digital platform for managing research activities, grants, publications, conferences, workshops, collaborations, innovation, and communication within the Directorate of Research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
