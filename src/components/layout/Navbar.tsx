@@ -346,7 +346,7 @@ export default function Navbar() {
                     onClick={() => setIsOpen(false)}
                     className="block w-full text-center py-3 px-4 bg-surface-subtle hover:bg-stone-200 text-brand-text border border-stone-200 font-semibold text-sm rounded-lg transition-colors"
                   >
-                    Workshop &amp; Events
+                    Upcoming Events
                   </Link>
                 </div>
               </div>

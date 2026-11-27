@@ -14,8 +14,7 @@ import {
   Quote,
   Target,
   Eye,
-  Heart,
-  ExternalLink
+  Heart
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
@@ -112,48 +111,6 @@ export default function Home() {
                 style={{ mixBlendMode: 'multiply' }}
               />
             </video>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Upcoming Event Banner - Two-Day Research Workshop */}
-      <section className="py-16 bg-surface-subtle border-b border-stone-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <motion.div
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="bg-surface-ink text-white rounded-2xl p-8 md:p-12 border border-stone-800 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8"
-          >
-            <div className="max-w-2xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand-secondary mb-3">
-                Upcoming Event · Registration Open
-              </p>
-              <h2 className="text-3xl md:text-4xl font-display font-semibold text-white mb-3 leading-tight">
-                Two-Day Research Workshop
-              </h2>
-              <p className="text-stone-300 text-base leading-relaxed">
-                Complete the official DRID Two-Day Research Workshop Registration Form to reserve your seat and participate in the upcoming research capacity-building sessions.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap gap-3 shrink-0 w-full lg:w-auto">
-              <a
-                href="https://docs.google.com/forms/d/e/1FAIpQLScokFHUhP3RemELhgB9Irz4IgYHYQnb0UBOvYADnaWreKXwmw/viewform?usp=preview"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto"
-              >
-                <Button size="lg" className="w-full sm:w-auto bg-brand-primary hover:bg-brand-primary-dark text-white px-7 h-12 text-sm font-semibold rounded-lg transition-colors">
-                  Register for Workshop <ExternalLink className="ml-2 h-4 w-4" />
-                </Button>
-              </a>
-              <Link to="/events" className="w-full sm:w-auto">
-                <Button size="lg" variant="outline" className="w-full sm:w-auto bg-transparent border-white/25 text-white hover:bg-white/10 hover:text-white px-7 h-12 text-sm font-semibold rounded-lg">
-                  View Events <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
-              </Link>
-            </div>
           </motion.div>
         </div>
       </section>
